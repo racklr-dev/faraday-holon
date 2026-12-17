@@ -3,7 +3,7 @@
  :deps {;; holon: the sparse predictive lattice being distilled into
         racklr-dev/holon
         {:git/url "https://github.com/racklr-dev/holon.git"
-         :git/sha "f8ecc45834c3c124e718c55a8c325f357741e6ff"}
+         :git/sha "7400aff"}
         ;; JSON for the teacher client (llama-server responses).
         org.clojure/data.json {:mvn/version "2.5.0"}
 
