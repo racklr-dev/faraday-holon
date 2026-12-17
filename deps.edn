@@ -1,0 +1,16 @@
+{:jolt/min-version "0.8.35"
+ :paths ["src"]
+ :deps {;; holon: the sparse predictive lattice being distilled into
+        racklr-agent/holon
+        {:git/url "https://github.com/racklr-agent/holon.git"
+         :git/sha "f8ecc45834c3c124e718c55a8c325f357741e6ff"}
+        ;; JSON for the teacher client (llama-server responses).
+        org.clojure/data.json {:mvn/version "2.5.0"}
+
+        ;; faraday-ledger: the thread-message store the corpus export reads.
+        ;; Pinned git dep, NOT a local edit: faraday source stays untouched.
+        racklr-dev/faraday-ledger
+        {:git/url "https://github.com/racklr-dev/faraday"
+         :git/sha "1059b1af8a97e72678f0b457fd1c0d3595342410"
+         :deps/root "ledger"}}
+ :aliases {:run {:main-opts ["-m" "faraday.holon.run"]}}}
